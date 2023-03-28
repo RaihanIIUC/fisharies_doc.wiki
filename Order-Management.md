@@ -1,6 +1,6 @@
 
 
- # API Endpoints
+ # Route Endpoints
 
 
 | Endpoint |HTTP Method | Method |  Parameter| Description| 
