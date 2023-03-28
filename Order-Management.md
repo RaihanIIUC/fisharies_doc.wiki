@@ -16,11 +16,21 @@
 |`admin/order/addproduct/pass`| `POST `| `OrderController@addproduct_pass` | `id ` |  | 
 |`admin/order/confirm/{id}`| ` GET`| `OrderController@confirm` | `id ` |  | 
 |` admin/order/create `| `GET`| `ProductOrderController@create` | `id ` |  | 
-|` admin/order/delete/{order}   `| `POST `| `ProductOrderController@order_delete` | `id ` |  | 
-|`admin/order/delivery-cancel    `| `POST `| `OrderController@orderDeliveryCancel` | `id ` |  | 
-|`admin/order/delivery-cancel    `| `POST `| `OrderController@orderDeliveryCancel` | `id ` |  | 
+|` admin/order/delete/{order} `| `POST `| `ProductOrderController@order_delete` | `id ` |  | 
+|`admin/order/delivery-confirm `| `POST `| `OrderController@orderDelivery` | `id ` |  | 
+|`admin/order/delivery-cancel  `| `POST `| `OrderController@orderDeliveryCancel` | `id ` |  | 
+|` admin/order/delivery-return `| `POST `| ` OrderController@orderDeliveryReturn` | `id ` |  | 
+|`admin/order/delivery-success `| `POST `| ` OrderController@orderDeliverySuccess` | `id ` |  | 
+|` admin/order/discount`| `POST `| `OrderController@orderDiscount` | `id ` |  | 
+|`admin/order/payment-info `| `POST `| ` OrderController@orderPayment` | `id ` |  | 
+|`admin/order/print/{id}`| `POST `| `OrderController@print` | `id ` |  | 
+|` admin/order/product`| `POST `| ` ProductOrderController@warehouse_product_pass ` | `id ` |  | 
+|`admin/order/delivery-success `| `POST `| ` OrderController@orderDeliverySuccess` | `id ` |  | 
+|` admin/order/product/edit/{id}   `| `POST `| `ProductOrderController@OrderProductUpdate` | `id ` |  | 
+|`admin/order/singleProduct-return     `| `POST `| `OrderController@ordersingleProductReturn` | `id ` |  | 
 
-|`admin/order/delivery-cancel    `| `POST `| `OrderController@orderDeliveryCancel` | `id ` |  | 
+
+
 
 
 
