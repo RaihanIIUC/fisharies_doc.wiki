@@ -1,3 +1,13 @@
+Order Module is way to serve the Client demand. 
+### WHO CAN ABLE TO PLACE ORDER ? 
+1. Modern Trade
+2. Online Client
+3. Inhouse Client 
+
+Online and Inhouse Client must have to be under a modern trade Client . Only Modern Trade will able store the product in warehouse and sell through order to Online and inhouse Client . 
+
+### On Which Price The Client Will get Item? 
+if Its Modern Trade they will get it on their party item stored purchase price . If Its Online Client he will get it on Products previously setted Online selling price and For Inhouse CLient same as Online Client Product has a Inhouse Selling price for Order time uses.
 
 
  # Route Endpoints
