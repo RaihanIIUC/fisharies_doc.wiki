@@ -30,20 +30,4 @@
 |`admin/order/singleProduct-return     `| `POST `| `OrderController@ordersingleProductReturn` | `id ` |  | 
 
 
-
-
-
-
  # ER Diagram of Database 
-
-
-
-
-
-
-# Sequence Diagram
-
-
-
-
-
