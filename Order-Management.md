@@ -9,6 +9,12 @@ Online and Inhouse Client must have to be under a modern trade Client . Only Mod
 ### On Which Price The Client Will get Item? 
 if Its Modern Trade they will get it on their party item stored purchase price . If Its Online Client he will get it on Products previously setted Online selling price and For Inhouse CLient same as Online Client Product has a Inhouse Selling price for Order time uses.
 
+### Is it Allowed for Client to Cancelled or Returned The Order?
+If any thing goes wrong and client wants to cancel the order and he is allowed to do it and if he needs to return the order he has two option for him 
+1. Partial Return (Only few or one Item Returned)
+2. Full Order Return 
+if he partially returned any item his discount on whole item will divided by the total and this new discount will applied as new discount for remaining item quantity . on the other hand if it is whole return of the order , then the given discount will be 0 for product wise discount .
+
 
  # Route Endpoints
 
