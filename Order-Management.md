@@ -38,7 +38,3 @@
 hello
 
 # Collaboration diagram
-
-
-# Math You need to Know 
- hello
