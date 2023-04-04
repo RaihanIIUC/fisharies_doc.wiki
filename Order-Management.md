@@ -57,5 +57,22 @@ hello
 ![order colla'aboaratioln_2023-04-03_16-56-35](https://user-images.githubusercontent.com/51045712/229579001-d88e45a0-49cf-4797-a85f-1b4f1c4c4313.png)
 
 
-# Math You need to Know 
-134
+# Math You need to Know  
+
+  ### pack and weight calculations
+ the default quantity will be on packet and you have to convert it to weight on kg .
+ 
+sample : 
+`($item->pivot->quantity * $item->pack->weight) kg` ;
+ `($item->pivot->quantity) pack `
+
+  if you want to reverse the calculation and takes quantity in kg : 
+
+ sample : `floor($item->pivot->quantity / $item->pack->weight) pack` ; 
+           `($item->pivot->quantity) kg  `
+  ### partial Return 
+suppose we have 5 ordered item with 150 tk per price and 100 tk discount on this item .
+now we want to return only 2 of item . 
+
+`100 / 5 = 20 ` now we get the per product discount and now can calculate the remaining quantity discount : `20 * 3 = 60 ` here `20*2 = 40 ` is returned quantity discount and 60 tk on remaining quantity discount . 
+ 
