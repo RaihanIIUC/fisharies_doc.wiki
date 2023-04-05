@@ -23,7 +23,7 @@ if he partially returned any item his discount on whole item will divided by the
 |---|--- | --- | --- | --|
 | `admin/order-history`|`POST`|`OrderController@store` | `party_type` `customer_id` `party_idx` `product_orders` `product_orders.processing_name product_orders.product_id product_orders.product_name product_orders.product_code product_orders.pack_size product_orders.quantity product_orders.quantity_kg product_orders.rate product_orders.discount_in_percentage product_orders.discount_in_amount product_orders.total_price`|We storing Placed Order from Client end with its Ordered Item. |
 |  `admin/order-history`  | `GET` | `OrderController@index` | `status`  `customer_type` | pulling all ordered from database and showing it  | 
-|` admin/order-history/create `| `GET`|  `OrderController@create` | order creation view page  | 
+|` admin/order-history/create `| `GET`|  `OrderController@create` |   | order creation view page|  
 |`admin/order-history/{order_history}`| `PUT PATCH`| `OrderController@update` | updating specific order  | 
 |`admin/order-history/{order_history}`| `DELETE`| `OrderController@destroy` | `id ` | delete specific order with its item | 
 |`admin/order-history/{order_history}`| ` GET`| `OrderController@show` | `id ` |  | 
