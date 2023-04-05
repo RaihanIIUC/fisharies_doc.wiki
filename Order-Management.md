@@ -47,6 +47,7 @@ if he partially returned any item his discount on whole item will divided by the
 
 A sequence diagram shows, as parallel vertical lines , different processes or objects that occur simultaneously, and, as horizontal arrows, the messages exchanged between them, in the order in which they occur. This allows the specification of simple runtime scenarios in a graphical manner.
 
+`Diagram loading ... `
 
 # Collaboration diagram
 
