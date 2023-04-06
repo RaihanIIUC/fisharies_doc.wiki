@@ -69,7 +69,7 @@ DO means Delivery Requisitions . As Modern Trade Items Demand some time factory 
 
 # Collaboration  Diagram 
 
-![1680754231](https://user-images.githubusercontent.com/51045712/230359114-f7d3a29d-81b5-48bb-8fb2-1849beee2aba.png)
+![requisition drawio (2)](https://user-images.githubusercontent.com/51045712/230359247-8f01f01b-b993-4548-8c7c-e35cdf21d72f.png)
 
 
 
