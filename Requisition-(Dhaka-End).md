@@ -65,3 +65,6 @@ DO means Delivery Requisitions . As Modern Trade Items Demand some time factory 
 |`admin/requisition-receive/update-products	 `| `GET`| `App\Http\Controllers\RequisitionReceiveController@updateSubmitted	` | `id ` |  | 
 |`admin/requisition-receive/resolve	 `| `GET`| ` App\Http\Controllers\RequisitionReceiveController@resolve	` | `id ` | | 
 |`admin/requisition/receive/status	 `| `POST `| `App\Http\Controllers\RequisitionReceiveController@status` | `id ` |  | 
+
+
+# Collaboration  Diagram 
