@@ -45,7 +45,7 @@ if he partially returned any item his discount on whole item will divided by the
 
 # Sequence and Process Diagram
 
-![order process flow drawio](https://user-images.githubusercontent.com/51045712/230766146-09fbd1f3-3588-4db5-b7a1-c8f69699418a.png)
+![new order item](https://user-images.githubusercontent.com/51045712/230766482-29ab1468-21f4-477d-a41a-bddebe6504ea.png)
 
 
 `Diagram loading ... `
