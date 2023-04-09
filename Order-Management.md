@@ -15,6 +15,28 @@ If any thing goes wrong and client wants to cancel the order and he is allowed t
 2. Full Order Return 
 if he partially returned any item his discount on whole item will divided by the total and this new discount will applied as new discount for remaining item quantity . on the other hand if it is whole return of the order , then the given discount will be 0 for product wise discount .
 
+# Features 
+
+* Order Cancelled Ability .
+* Order Partial Quantity Return and also Full Order Return and Partial Full Item Return Ability.
+* Print the Order Details with Remarks 
+* Can Access Order Return List , Order Cancelled List and Order Pending Delivery , Order Delivery Success list from Tab aligned with List table.
+* Can Make Payment Using Cash , Check , Bank , Mobile Bank (Bkash , Rocket , Nogod)  .
+
+
+
+# Pre Requisite's
+
+1. Product Creation 
+ > Production Management , Product List 
+
+2. Client Creation 
+> Client Management , Client Create .
+
+3. Stock Availability
+> Inventory Management, Stock List .
+> Must have to have Stock items to sell 
+
 
  # Route Endpoints
 
