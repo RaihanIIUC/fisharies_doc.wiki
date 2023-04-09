@@ -43,9 +43,10 @@ if he partially returned any item his discount on whole item will divided by the
  # ER Diagram of Database 
 ![order diagram (8)](https://user-images.githubusercontent.com/51045712/229416361-5fc9bdcd-ec84-49b7-958d-59d361805d38.png)
 
-# Sequence Diagram
+# Sequence and Process Diagram
 
-A sequence diagram shows, as parallel vertical lines , different processes or objects that occur simultaneously, and, as horizontal arrows, the messages exchanged between them, in the order in which they occur. This allows the specification of simple runtime scenarios in a graphical manner.
+![order process flow drawio](https://user-images.githubusercontent.com/51045712/230766146-09fbd1f3-3588-4db5-b7a1-c8f69699418a.png)
+
 
 `Diagram loading ... `
 
