@@ -36,6 +36,7 @@ if he partially returned any item his discount on whole item will divided by the
 3. Stock Availability
 > Inventory Management, Stock List .
 > Must have to have Stock items to sell 
+> to give client requisition of items quantity , you must have to go to Requisition and create a requisition for this client and then you are free to order now.
 
 
  # Route Endpoints
