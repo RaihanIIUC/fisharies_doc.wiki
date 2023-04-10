@@ -98,6 +98,8 @@ Imperfect Requisition with having a remark for this imperfect and a sample or a 
 |`admin/requisition-receive/resolve	 `| `GET`| ` App\Http\Controllers\RequisitionReceiveController@resolve	` | `id ` | | 
 |`admin/requisition/receive/status	 `| `POST `| `App\Http\Controllers\RequisitionReceiveController@status` | `id ` |  | 
 
+# Sequence and Process Diagram 
+hello 
 
 # Collaboration  Diagram 
 
