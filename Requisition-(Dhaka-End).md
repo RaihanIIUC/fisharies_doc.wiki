@@ -19,6 +19,24 @@ DO means Delivery Requisitions . As Modern Trade Items Demand some time factory 
 
 # Features 
 
+* Add Requisition for multiple product at the same time.
+* Can edit Items Quantity .
+* can edit full Requisitions Data. 
+* can detach item from requisitions .
+* Can delete requisitions .
+* can print requisitions
+* can get all recent requisitions at one place .
+* can get imperfect requisitions at one place .
+* can create Delivery Order  for partially deliver requisition
+> as a example on creation time , we keep 100kg for one items. now we want to partially deliver only 50kg quantity items on this recurring 
+requisitions .he can do it easily from do page . if he wants to deliver it in 3 parts with giving 30kg on a delivery .
+
+* Upload pdf to system for requisitions and download to computer.
+* can  dispatch order watching stock availability and up to date with stock quantity available in bulk stock .
+* On the unloading time from Dhaka end , if dhaka end received more quantity or less quantity than provided quantity then , we manage it by 
+Imperfect Requisition with having a remark for this imperfect and a sample or a pdf or png or we can say a file as a proof of this imperfect requisitions. 
+* Barcode for scan from dhaka end unload .
+
 
 # Pre Requisites
 
@@ -29,7 +47,7 @@ DO means Delivery Requisitions . As Modern Trade Items Demand some time factory 
 3. Attach Product with Client 
 > from client management in Client list you can attach the product with client and that's it now your client and product are attached .
 ### Optional 
-4. good to have bank account or if Bikash , Rocket or Nogod account as your convenience.
+>  good to have bank account or if Bikash , Rocket or Nogod account as your convenience.
 
 
  # Route Endpoints
