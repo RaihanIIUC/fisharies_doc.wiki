@@ -16,7 +16,7 @@
 > Need to add Block list from configuration in Production management .
 * Size List 
 > Need to add Size list for Block grade from Configuration in Production management.
-* Need to have 
+* Need to Know for Processing item in Processing Unit.
 > iqf_variant as  ['iqf', 'raw_iqf_shrimp', 'blanched_iqf_shrimp', 'cooked_iqf_shrimp']
 
 > block_variant as ['block_frozen', 'raw_bf_shrimp', 'semi_iqf'];
