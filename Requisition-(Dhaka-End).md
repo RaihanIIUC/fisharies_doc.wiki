@@ -99,7 +99,9 @@ Imperfect Requisition with having a remark for this imperfect and a sample or a 
 |`admin/requisition/receive/status	 `| `POST `| `App\Http\Controllers\RequisitionReceiveController@status` | `id ` |  | 
 
 # Sequence and Process Diagram 
-hello 
+
+![Dhaka Requisition,DO and Product Receiving _page-0001](https://user-images.githubusercontent.com/51045712/230829458-620b14c5-e1a2-4721-af27-cd83ebb07401.jpg)
+
 
 # Collaboration  Diagram 
 
