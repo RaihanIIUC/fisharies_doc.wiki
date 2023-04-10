@@ -3,6 +3,21 @@
 
 # Features 
 
+* Can Add Requisitions with multiple items on different grade .
+* A Drafts for filtering created Requisitions 
+> as soon as requisition's will be created it will directly go to processing requisitions list
+> it will go to Drafts to validate the Requisitions . If any change needed admin will able to 
+> change the requisitions data or edit the product . 
+* Can Add the new Items to the requisitions after creation of the requisitions.
+* can Edit both Individual items quantity and full Requisition's too.
+* Can add suppliers to the requisition items .
+* can manage Requisition with multiple status and have a tab option to manage the status .
+* A requisition can't enter for final requisition list without confirming the requisitions.
+> have a separate list for watching the pending requisitions list .
+* Can Approved , Reject , Return the requisitions .
+* for reject , Return we store the customer remark for this decisions and we show it to admin in separate list .
+* can send to unload from requisition's list . 
+* a separate 
 
 # Pre Requisites 
 
