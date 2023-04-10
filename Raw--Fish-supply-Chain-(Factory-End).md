@@ -3,6 +3,7 @@
 
 # Features 
 
+### Requisition management 
 * Can Add Requisitions with multiple items on different grade .
 * A Drafts for filtering created Requisitions 
 > as soon as requisition's will be created it will directly go to processing requisitions list
@@ -17,7 +18,23 @@
 * Can Approved , Reject , Return the requisitions .
 * for reject , Return we store the customer remark for this decisions and we show it to admin in separate list .
 * can send to unload from requisition's list . 
-* a separate 
+
+### Gate Man 
+* can able to check in the raw item with Vehicle Number , Challan No , Remark.  
+* can able to unload the order using barcode scanner . 
+* from gate man unload , can able to provide dead and alive quantity for items .
+
+### Chill Room 
+* Transfer Stock To Processing Unit
+> here user can also able to select Processing Type and  Processing Variant and also Production Quantity with alive , dead both type .
+* can watch the stock details , Return Stock , Total Stock .
+
+### processing unit 
+* can manage Processing type wise Product with its variance .
+> can able to manage the Variance of the type easily .
+#### IQF processing 
+
+
 
 # Pre Requisites 
 
