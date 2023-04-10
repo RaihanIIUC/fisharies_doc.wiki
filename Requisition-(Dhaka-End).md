@@ -1,4 +1,4 @@
-# Requisition Module Must Need to Know Info 
+# Purpose 
 
 ### what Requisition does in ERP ?
 it's way to provide Modern Trade(Party Type) Items so that They can sell those item to their online and inhouse client . When A Requisition will successfully placed after the process completions the given Items quantity will be added to Modern Trade Inventory Product Stock . When Modern Trade lack any product they need in market to sell they will get the requisition with requested quantity .
@@ -16,6 +16,20 @@ On Unloading the Requisition (DO -> partially created Requisition ) if gateman r
 ### what is DO ?
 DO means Delivery Requisitions . As Modern Trade Items Demand some time factory have to release the items that he have on hand partially to keep the sell on. For this problem , Requisition can be divided into multiple portion until full requested quantity will not be given to Modern Trade (Party ) . And The on delivery time we delivered the requisition partially. 
 
+
+# Features 
+
+
+# Pre Requisites
+
+1. Product Creation 
+> from product management add product to system .
+2. Client Create( Only Modern Trade)
+> need to create client from Client Management with type Modern Trade .
+3. Attach Product with Client 
+> from client management in Client list you can attach the product with client and that's it now your client and product are attached .
+### Optional 
+4. good to have bank account or if Bikash , Rocket or Nogod account as your convenience.
 
 
  # Route Endpoints
