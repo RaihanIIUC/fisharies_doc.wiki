@@ -74,7 +74,29 @@
 
 
 # Route Endpoint's
-`dd` 
+
+
+
+| Endpoint |HTTP Method | Method |  Parameter| Description| 
+|---|--- | --- | --- | --|
+| `admin/order-history`|`POST`|`OrderController@store` | `party_type` `customer_id` `party_idx` `product_orders` `product_orders.processing_name product_orders.product_id product_orders.product_name product_orders.product_code product_orders.pack_size product_orders.quantity product_orders.quantity_kg product_orders.rate product_orders.discount_in_percentage product_orders.discount_in_amount product_orders.total_price`|We storing Placed Order from Client end with its Ordered Item. |
+|  `admin/order-history`  | `GET` | `OrderController@index` | `status`  `customer_type` | pulling all ordered from database and showing it  | 
+|` admin/order-history/create `| `GET`|  `OrderController@create` |   | order creation view page|  
+|`admin/order-history/{order_history}`| `PUT PATCH`| `OrderController@update` |  | updating specific order  | 
+|`admin/order-history/{order_history}`| `DELETE`| `OrderController@destroy` | `id ` | delete specific order with its item | 
+|`admin/order-history/{order_history}`| ` GET`| `OrderController@show` | `id ` |  | 
+|` admin/order-history/{order_history}/edit`| ` GET`| `OrderController@edit` | `id ` | show edit page from specific order | 
+|`admin/order/addproduct/pass`| `POST `| `OrderController@addproduct_pass` | `id ` | sending party products details using ajax | 
+|`admin/order/confirm/{id}`| ` POST`| `OrderController@confirm` | `id ` | as after creation of order its in pending list , we confirm it and add it to pending delivery list | 
+|` admin/order/delete/{order} `| `POST `| `ProductOrderController@order_delete` | `id ` | delete items of orders | 
+|`admin/order/delivery-confirm `| `POST `| `OrderController@orderDelivery` | `id ` | consent confirmation for start delivery confirm  | 
+|`admin/order/delivery-cancel  `| `POST `| `OrderController@orderDeliveryCancel` | `id ` | If client wants to cancel the order cancel , this provides this features | 
+|` admin/order/delivery-return `| `POST `| ` OrderController@orderDeliveryReturn` | `id ` | if client wants to return the order , delivery return event will call | 
+|`admin/order/delivery-success `| `POST `| ` OrderController@orderDeliverySuccess` | `id ` | if he finally wants to deliver it to customer , he must have call this event to sent this to customer delivery success. | 
+|`admin/order/print/{id}`| `POST `| `OrderController@print` | `id ` | Printing details of order with its status and other details | 
+|` admin/order/product/edit/{id}   `| `POST `| `ProductOrderController@OrderProductUpdate` | `id ` | Edit single product and change the item details event. | 
+|`admin/order/singleProduct-return     `| `POST `| `OrderController@ordersingleProductReturn` | `id ` | event to return single / specific item return only or from 100 items he wants to return 40 items or he wants to return full 100 both things will goes with this event. | 
+
 
 
 # Sequential and Process Diagram
