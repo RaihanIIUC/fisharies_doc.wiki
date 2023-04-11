@@ -26,14 +26,14 @@ we have Modern Trade , Inhouse client , Online client . With Modern Trade we ens
 
 # route End points 
 
-| Endpoint |HTTP Method | Method |  Parameter| Description| 
+| Endpoint |HTTP Method | Method | Parameter| Description| 
 |---|--- | --- | --- | --|
-| `admin/party/products/info`|`POST `|`	App\Http\Controllers\PartyController@party_products` | |  |
+| `admin/party/products/info`|`POST `|`App\Http\Controllers\PartyController@party_products` | |  |
 | `admin/party-management`|`GET `|`App\Http\Controllers\PartyController@index` | |  |
-| `admin/party-management/create`|`GET `|`	App\Http\Controllers\PartyController@create	` | |  |
-| `admin/party-management/{party_management}`|`POST `|` App\Http\Controllers\PartyController@edit` | |  |
+| `admin/party-management/create`|`GET `|`App\Http\Controllers\PartyController@create	` | |  |
+| `admin/party-management/{party_management}`|`POST `|`App\Http\Controllers\PartyController@edit` | |  |
 | `admin/party-management`|`GET `|`App\Http\Controllers\PartyController@store` | |  |
 | `admin/party-management/{party_management}/edit`|`POST `|`App\Http\Controllers\PartyController@edit` | |  |
-| `admin/party-management/{party_management}`|`PUT PATCH `|` App\Http\Controllers\PartyController@update` | |  |
+| `admin/party-management/{party_management}`|`PUT PATCH `|`App\Http\Controllers\PartyController@update` | |  |
 | `admin/party-management/{party_management}`|`DELETE `|`App\Http\Controllers\PartyController@destroy` | |  |
 
