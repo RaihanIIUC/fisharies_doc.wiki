@@ -19,3 +19,5 @@
 * Choose One from Supply Item , which are previously added to system.
 * for Block category , Choose block grade and block size from select option and system will automatically pick the selected option for this product .
 
+# Batch Code Maker 
+
