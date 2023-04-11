@@ -36,6 +36,3 @@
 | `admin/party-management/{party_management}`|`PUT PATCH `|` App\Http\Controllers\PartyController@update` | |  |
 | `admin/party-management/{party_management}`|`DELETE `|`App\Http\Controllers\PartyController@destroy` | |  |
 
-
-# Sequence and Process diagram 
-
