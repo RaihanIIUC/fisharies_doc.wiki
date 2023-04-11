@@ -33,6 +33,25 @@
 * can manage Processing type wise Product with its variance .
 > can able to manage the Variance of the type easily .
 #### IQF processing 
+* can measure soaking weight .
+* can measure glazing weight with loss percentage and gain percentage .
+* can measure return and wastage weight .
+
+### block processing 
+* can blocking with grades .
+* can block counter .
+* can calculate Excess volume.
+* can also calculate return and wastage .
+
+### Store In 
+* on the time of move to store one can grade a product with multiple grading with different quantity of given amount.
+* can transfer items quantity to Cold Storage .
+
+### Cold Storage 
+* can create multiple storage for product stock .
+* can transfer amount from bulk storage to other storage.
+* can watch a report of product damage amount , transfer amount , Reprocessed amount , closing stock data live.
+* can reprocessed the specific amount , can calculate and keep track of damage quantity.
 
 
 
