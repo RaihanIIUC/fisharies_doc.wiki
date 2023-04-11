@@ -1,5 +1,6 @@
 # Purpose 
-
+We have multiple fish type to sell in market . Now we want to leverage the market by creating a client layer to make our sell easy to customer.
+we have Modern Trade , Inhouse client , Online client . With Modern Trade we ensure that other inhouse and online client are under the modern trade and it makes easy to product flow maintain to client to vendor and vendor to customer. 
 
 # Features 
 
