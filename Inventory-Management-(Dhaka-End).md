@@ -1,7 +1,7 @@
 # Purpose 
 
-
-### Who is it for ?
+As Client didn't wants to manually calculate his/her current stock and what's the status of the ordered item and how many are in on the processing and how many are already delivered to customer . To get the client items all current overview of the products received and ordered delivered , client need some thing where a client can track all his items changes live  on change of any items . 
+ 
 For getting a overview of Modern Trade Client Type Items Stocks in one place . here Modern Trades All Products Ordered , Delivered , Gotten Requisition etc was calculated on time once any changes happens to stock of Modern Trade. 
 
 # Pre Requisites 
