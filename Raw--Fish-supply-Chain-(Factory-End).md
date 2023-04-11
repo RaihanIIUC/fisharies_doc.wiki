@@ -76,7 +76,8 @@
 # Route Endpoint's
 
 
- 
+### Requisitions and supply with Unload Supply 
+
 | Endpoint |HTTP Method | Method |  Parameter| Description| 
 |---|--- | --- | --- | --|
 | ` admin/production-requisition/create`|`GET `|`App\Http\Controllers\ProductionRequisitionController@create` | |  |
@@ -94,8 +95,48 @@
 |` admin/production-supply/{production_supply}/edit`| `GET `| ` App\Http\Controllers\ProductionSupplyListController@edit` | `id ` | | 
 |`admin/production-supply/{production_supply}`| `PUT PATCH `| ` App\Http\Controllers\ProductionSupplyListController@update` | `id ` |  | 
 |` admin/production-supply/{production_supply}`| `DELETE	 `| `App\Http\Controllers\ProductionSupplyListController@destroy` | `id ` | | 
- 
+| ` admin/production/unload/gate_man/raw_item`|`GET `|`App\Http\Controllers\ProductionUnloadController@gateman_raw_item` | |  |
+| ` admin/production-unload`|`GET `|`App\Http\Controllers\ProductionUnloadController@index` | |  |
 
+
+
+### IQF  / Block Processing 
+
+| Endpoint |HTTP Method | Method |  Parameter| Description| 
+|---|--- | --- | --- | --|
+| `admin/production/processing-unit/iqf`|`GET `|`App\Http\Controllers\Production\ProductionIqfController@index` | |  |
+| `admin/production/processing-unit/raw_iqf_shrimp`|`GET `|`App\Http\Controllers\Production\ProductionIqfController@raw_iqf_shrimp_index` | |  |
+| `admin/production/processing-unit/cooked_iqf_shrimp`|`GET `|`App\Http\Controllers\Production\ProductionIqfController@cooked_iqf_shrimp_index` | |  |
+| `admin/production/processing-unit/blanched_iqf_shrimp`|`GET `|`App\Http\Controllers\Production\ProductionIqfController@blanched_iqf_shrimp_index` | |  |
+| `admin/production/processing-unit/iqf/data_pass`|`GET `|`App\Http\Controllers\Production\ProductionIqfController@data_pass` | |  |
+| `admin/production/processing-unit/processing`|`POST `|`App\Http\Controllers\Production\ProductionIqfController@processing` | |  |
+| `admin/production/processing-unit/fillet_processing `|`POST `|`App\Http\Controllers\Production\ProductionIqfController@fillet_processing` | |  |
+| `admin/production/processing-unit/fillet_soaking `|`POST `|`App\Http\Controllers\Production\ProductionIqfController@fillet_soaking` | |  |
+| `admin/production/processing-unit/fillet_glazing `|`POST `|` App\Http\Controllers\Production\ProductionIqfController@fillet_glazing` | |  |
+| `admin/production/processing-unit/processing_to_clean	`|`POST `|` App\Http\Controllers\Production\ProductionIqfController@processing_to_clean` | |  |
+| `admin/production/processing-unit/cleaning_to_grading `|`POST `|`  App\Http\Controllers\Production\ProductionIqfController@cleaning_to_grading` | |  |
+| `admin/production/processing-unit/cleaning_to_glazing `|`POST `|`App\Http\Controllers\Production\ProductionIqfController@cleaning_to_glazing` | |  |
+| `admin/production/processing-unit/processing_to_glazing`|`POST `|`  App\Http\Controllers\Production\ProductionIqfController@processing_to_glazing` | |  |
+| `admin/production/processing-unit/processing_to_soaking`|`POST `|`App\Http\Controllers\Production\ProductionIqfController@processing_to_soaking` | |  |
+| `admin/production/processing-unit/soaking_to_glazing`|`POST `|`App\Http\Controllers\Production\ProductionIqfController@soaking_to_glazing` | |  |
+| `admin/production/processing-unit/glazing_to_randw`|`POST `|`App\Http\Controllers\Production\ProductionIqfController@glazing_to_randw` | |  |
+| `admin/production/processing-unit/grading	`|`POST `|`App\Http\Controllers\Production\ProductionIqfController@grading` | |  |
+| `admin/production/processing-unit/grading_to_glazing`|`POST `|`App\Http\Controllers\Production\ProductionIqfController@grading_to_glazing` | |  |
+| `admin/production/processing-unit/soaking`|`POST `|`App\Http\Controllers\Production\ProductionIqfController@soaking` | |  |
+| `admin/production/processing-unit/glazing`|`POST `|`App\Http\Controllers\Production\ProductionIqfController@glazing	` | |  |
+| `admin/production/processing-unit/randw`|`POST `|`App\Http\Controllers\Production\ProductionIqfController@randw` | |  |
+| `admin/production/processing-unit/soaking/data_pass	`|`POST `|`App\Http\Controllers\Production\ProductionIqfController@soaking_data_passg` | |  |
+| `admin/production/processing-unit/glazing/data_pass`|`POST `|`App\Http\Controllers\Production\ProductionIqfController@glazing_data_pass` | |  |
+| `admin/production/processing-unit/randw/data_pass`|`POST `|`App\Http\Controllers\Production\ProductionIqfController@randw_data_pass` | |  |
+
+
+### inventory 
+| Endpoint |HTTP Method | Method |  Parameter| Description| 
+|---|--- | --- | --- | --|
+| `admin/inventory/move_to_store`|`POST `|`App\Http\Controllers\Inventory\InventoryStoreInController@move_to_store` | |  |
+| `admin/inventory/store-in`|`GET `|`App\Http\Controllers\Inventory\InventoryStoreInController@store_in` | |  |
+| `admin/inventory/cold_storage/bulk_storage_datapass`|`POST `|`App\Http\Controllers\Inventory\InventoryStoreInController@bulk_storage_datapass`| |  |
+| `admin/inventory/cold_storage/bulk_storage`|`GET `|`App\Http\Controllers\Inventory\InventoryStoreInController@bulk_storage` | |  |
 
 # Sequential and Process Diagram
 
