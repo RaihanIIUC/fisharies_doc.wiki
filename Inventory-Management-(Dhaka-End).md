@@ -27,3 +27,5 @@ For getting a overview of Modern Trade Client Type Items Stocks in one place . h
 
 # Collaboration Diagram 
 
+![inventory Management  drawio](https://user-images.githubusercontent.com/51045712/231100629-1efc8542-326e-4106-b7dc-2c957ae69508.png)
+
