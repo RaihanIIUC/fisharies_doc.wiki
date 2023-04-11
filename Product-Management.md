@@ -20,4 +20,14 @@
 * for Block category , Choose block grade and block size from select option and system will automatically pick the selected option for this product .
 
 # Batch Code Maker 
+ `let iqf_variant = ['iqf', 'raw_iqf_shrimp', 'blanched_iqf_shrimp', 'cooked_iqf_shrimp'] `
 
+` let block_variant = ['block_frozen', 'raw_bf_shrimp', 'semi_iqf'] `
+
+### Batch code for IQF type 
+
+`$product->processing_name .'#'. $product->variant .'#'.$product->supplyitem->id .'#'.$p_grade->id.'#'.$p_grade->name.'#'.$product->supplyitem->name`
+
+### Batch code for Block and others 
+`$product->processing_name.'#'.$product->variant.'#'.$product->supplyitem->id.'#'.$request->block_id.'#'.$processing_block->block_size.'#'.$request->block_size_id.'#'.$processing_block_size->size.'#'.$product->supplyitem->name;
+`
