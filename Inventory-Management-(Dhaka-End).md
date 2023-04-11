@@ -1,4 +1,6 @@
 # Purpose 
+
+
 ### Who is it for ?
 For getting a overview of Modern Trade Client Type Items Stocks in one place . here Modern Trades All Products Ordered , Delivered , Gotten Requisition etc was calculated on time once any changes happens to stock of Modern Trade. 
 
@@ -22,7 +24,7 @@ For getting a overview of Modern Trade Client Type Items Stocks in one place . h
 
 | Endpoint |HTTP Method | Method |  Parameter| Description| 
 |---|--- | --- | --- | --|
-| `admin/inventory/stock`|`GET `|`	App\Http\Controllers\InventoryManagementController@index` | |  |
+| `admin/inventory/stock`|`GET `|`App\Http\Controllers\InventoryManagementController@index` | |  |
  
 
 # Collaboration Diagram 
