@@ -1,5 +1,8 @@
 # purpose 
+In Dhaka End we sell product and to sell the product we have to first stock items under a client so that the process continue fluently . 
+But when Dhaka End going to fill up the empty stock or wants to increase the stock quantity then Dhaka End will go for Requisition for those client . Requisition quantity will deducted from factory end . It should have to keep ready for Dhaka end that's why Factory End keeps processing the required items using the factory end processing unit for Dhaka End Demand . 
 
+Whenever Dhaka End Required items for requisitions given to client , their main Item source to provide is from Factory End. After completion of the full process and grading system item will be stock to cold storage and also other storage . Once the requisitions confirmed the items stock deduction from bulk storage will be there and will show the details with remaining stock quantity.
 
 # Features 
 
