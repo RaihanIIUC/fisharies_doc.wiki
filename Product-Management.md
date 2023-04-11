@@ -1,5 +1,8 @@
 # Purpose 
 
+Product management is a way to make product available for dhaka end used only . Dhaka end product use is Client Enlist of products and to check the stock availability and giving requisition by checking same product stock from cold storage -> bulk storages -> bulk storage.
+Using this IQF and block type will be separated from each others and also check stock . it will also has Market name with this customer can identify the products .
+
 # Pre Requisite's
 * supply Item must have to be in system .
 * Pack Size need to be in system.
