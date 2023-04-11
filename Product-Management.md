@@ -20,6 +20,8 @@
 * for Block category , Choose block grade and block size from select option and system will automatically pick the selected option for this product .
 
 # Batch Code Maker 
+ we need seprate batch code for every product on its variants for make connection with factory end cold storage bulk storage .
+
  `let iqf_variant = ['iqf', 'raw_iqf_shrimp', 'blanched_iqf_shrimp', 'cooked_iqf_shrimp'] `
 
 ` let block_variant = ['block_frozen', 'raw_bf_shrimp', 'semi_iqf'] `
